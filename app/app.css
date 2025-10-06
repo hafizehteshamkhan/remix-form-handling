@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+#motion-demo {
+  offset-path: path("M0.5 407L77 22.5L195.5 370L317.5 15.5L454.5 370L529.5 2.5L680.5 347.5L791 22.5L936.5 347.5L1055 2.5L1222 320.5L1282.5 2.5L1441 282.5L1525.5 15.5L1626 347.5L1684 15.5");
+  animation: move 8s infinite alternate ease-in-out;
+  width: 40px;
+  border-radius: 30px;
+  height: 40px;
+  background: #3e0f0f;
+}
+
+@keyframes move {
+  0% {
+    offset-distance: 0%;
+  }
+  100% {
+    offset-distance: 100%;
+  }
+}
+
