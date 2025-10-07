@@ -10,11 +10,13 @@ export function meta({ }: Route.MetaArgs) {
 
 export default function Home() {
   return <>
-    <p className="text-center mt-[20px]">Remis With <span className="font-bold text-amber-300">Ts</span></p>
+  <div className="bg-amber-400">
+    <p className="text-center mt-[20px]">Remix With <span className="font-bold text-gray-500">Ts</span></p>
+  </div>
       <hr />
     <div className="flex justify-center items-center mt-[10px] gap-[20px]">
-      <Link to={"/student"} className="border p-3 rounded-[10px]">Create a student</Link>
-      <Link to={"/list"} className="border p-3 rounded-[10px]">List All Student</Link>
+      <Link to={"/student"} className="border p-3 rounded-[10px] hover:bg-pink-500 hover:text-white">Create a student</Link>
+      <Link to={"/list"} className="border p-3 rounded-[10px] hover:bg-pink-500 hover:text-white">List All Student</Link>
     </div>
   </>;
 }

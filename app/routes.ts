@@ -5,3 +5,4 @@ export default [
     route('student', 'routes/student.tsx'),
     route('list', 'routes/list.tsx')
 ];
+
